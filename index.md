@@ -13,10 +13,11 @@ Chalo ("we", "our", "the app") is operated by Mintaka Labs. This Privacy Policy 
 * **Photos & Media:** Drivers may choose or be required to upload or select a profile photo from their device gallery or camera to complete their driver profile.
 * Additional profile details you choose to provide (e.g. vehicle details for drivers).
 
-**Location Information**
+## Location Information
 
-* Real-time GPS location, used to match drivers with nearby passengers, calculate routes, and show live trip progress.
-* For drivers, location may be collected while the app is running in the background, in order to keep your position updated to nearby passengers during an active or available-for-rides state & for the notifications system to be running smoothly while the dirver is online.
+* Real-time GPS location, used to match drivers with nearby passengers, calculate routes and pickup charges, and show live trip progress.
+  For drivers, location is collected while they are online or on an active ride or order, including when the app is in the background or the screen is locked. While online, it is used to find nearby requests and alert the driver. During an active ride or order, the driver's live location is shared with that customer.
+* Collection for these purposes stops when the driver is offline and has no active ride or order.
 * Passengers may optionally save a "Home" and/or "Work" location for convenience. These saved locations are stored permanently in our systems until the user deletes them or requests account deletion.
 * We may also capture a passenger's general area on their first app use, to help us understand demand across different parts of the city.
 
